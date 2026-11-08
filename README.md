@@ -16,6 +16,7 @@ Financial reports are posted monthly in the first week of every month. *Starting
 
 **4. The core formatting of sheets and documents is subject to change, but will always contain essential information.**
 
+**5. All public financial records for Wackshop Games LLC are licensed under CC BY-NC-SA 4.0. They may be read and distribute freely for non-commercial use.**
 
 ## Contact Wackshop Games
 
