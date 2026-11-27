@@ -20,4 +20,4 @@ Financial reports are posted monthly in the first week of every month. *Starting
 
 ## Contact Wackshop Games
 
-- Demetrius Dixon (Studio Head): demetriusdixon on Discord
+- Demetrius Dixon (Studio Head): demetriusdixon on Discord (https://discord.com/users/1203983922996707362)
